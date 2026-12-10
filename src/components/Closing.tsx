@@ -34,10 +34,10 @@ export function Closing() {
       <div className="max-w-4xl mx-auto text-center relative z-10">
         <FadeIn>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-brand-ivory mb-8 leading-[1.15] text-balance">
-            Em <span className="text-brand-gold-light">2026</span> provamos que o cliente do bairro{' '}
-            <span className="text-brand-gold-light">chega barato</span>. Em{' '}
-            <span className="text-brand-gold-light">2027</span>, cada clique{' '}
-            <span className="text-brand-gold-light">vira venda no caixa</span>.
+            Em <span className="text-brand-gold-light">2026</span> validamos a força do{' '}
+            <span className="text-brand-gold-light">tráfego local</span>. Em{' '}
+            <span className="text-brand-gold-light">2027</span>, é hora de escalar essa demanda para{' '}
+            <span className="text-brand-gold-light">todas as lojas</span>.
           </h2>
 
           <p className="text-xl sm:text-2xl font-heading font-semibold text-brand-gold-light mb-10">

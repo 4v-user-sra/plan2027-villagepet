@@ -851,8 +851,8 @@ export const deliveriesTableData = {
 
 export const closingData = {
   eyebrow: "10 · Encerramento & Mensagem de Visão",
-  headline: "Em 2026 provamos que o cliente do bairro chega barato.",
-  subheadline: "Em 2027, cada clique vira venda no caixa.",
+  headline: "Em 2026 validamos a força do tráfego local.",
+  subheadline: "Em 2027, é hora de escalar essa demanda para todas as lojas.",
   thankYou: "Muito obrigado!",
   tagline:
     "Megastore tem fila. Village Pet tem o Rafael, o estacionamento na porta e a compra em 5 minutos. Vamos contar isso para cada tutor a 5 km de cada loja.",
